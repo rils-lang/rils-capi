@@ -1,0 +1,16 @@
+[package]
+name = "rils_capi"
+version = "0.4.0"
+edition = "2024"
+rust-version = "1.85"
+publish = false
+description = "Experimental host-neutral C ABI and C# facade for embedding Rils"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/rils-lang/rils-capi"
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+rils_bytecode = { git = "https://github.com/rils-lang/rils.git", tag = "v0.4.0" }
+rils_runtime = { git = "https://github.com/rils-lang/rils.git", tag = "v0.4.0" }
