@@ -113,7 +113,7 @@ dependencies = [
 [[package]]
 name = "rils_builtins"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins_macros",
  "rils_stdlib",
@@ -124,7 +124,7 @@ dependencies = [
 [[package]]
 name = "rils_builtins_macros"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -135,7 +135,7 @@ dependencies = [
 [[package]]
 name = "rils_bytecode"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins",
  "rils_compiler",
@@ -159,7 +159,7 @@ dependencies = [
 [[package]]
 name = "rils_compiler"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins",
  "rils_frontend",
@@ -171,7 +171,7 @@ dependencies = [
 [[package]]
 name = "rils_driver"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_frontend",
  "rils_host",
@@ -181,7 +181,7 @@ dependencies = [
 [[package]]
 name = "rils_execution"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins",
  "rils_frontend",
@@ -195,7 +195,7 @@ dependencies = [
 [[package]]
 name = "rils_frontend"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins",
  "rils_host",
@@ -205,7 +205,7 @@ dependencies = [
 [[package]]
 name = "rils_host"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_syntax",
  "serde_json",
@@ -214,7 +214,7 @@ dependencies = [
 [[package]]
 name = "rils_native"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_syntax",
  "rils_value",
@@ -223,7 +223,7 @@ dependencies = [
 [[package]]
 name = "rils_project"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "serde",
  "toml",
@@ -232,7 +232,7 @@ dependencies = [
 [[package]]
 name = "rils_runtime"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_builtins",
  "rils_driver",
@@ -248,7 +248,7 @@ dependencies = [
 [[package]]
 name = "rils_stdlib"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "hashbrown",
  "rils_native",
@@ -260,7 +260,7 @@ dependencies = [
 [[package]]
 name = "rils_stdlib_macros"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -271,7 +271,7 @@ dependencies = [
 [[package]]
 name = "rils_syntax"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_syntax_macros",
 ]
@@ -279,7 +279,7 @@ dependencies = [
 [[package]]
 name = "rils_syntax_macros"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "proc-macro2",
  "quote",
@@ -289,7 +289,7 @@ dependencies = [
 [[package]]
 name = "rils_value"
 version = "0.4.0"
-source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#f31fcebb0428e45218bb5443faf1bc5779e1305f"
+source = "git+https://github.com/rils-lang/rils.git?tag=v0.4.0#b308a6237f8a663d450aeb145581a8fa5f795f83"
 dependencies = [
  "rils_syntax",
 ]
